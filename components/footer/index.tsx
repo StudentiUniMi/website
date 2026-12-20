@@ -30,12 +30,12 @@ const Footer = () => {
       icon: Send,
       hoverColor: useColorModeValue("blue.500", "blue.400"),
     },
-    {
-      label: "Discord",
-      href: "https://discord.gg/SwPzAkv4A4",
-      icon: MessageCircle,
-      hoverColor: useColorModeValue("indigo.500", "indigo.400"),
-    },
+    // {
+    //   label: "Discord",
+    //   href: "https://discord.gg/SwPzAkv4A4",
+    //   icon: MessageCircle,
+    //   hoverColor: useColorModeValue("indigo.500", "indigo.400"),
+    // },
     {
       label: "GitHub",
       href: "https://github.com/StudentiUnimi",
